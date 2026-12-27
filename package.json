@@ -1,0 +1,1 @@
+{"name":"nulo-call","private":true,"engines":{"node":">=22.12.0"},"dependencies":{"@wppconnect-team/wppconnect":"2.4.8","ws":"8.21.3"}}

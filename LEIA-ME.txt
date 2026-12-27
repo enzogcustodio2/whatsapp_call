@@ -1,0 +1,24 @@
+NULO Call Engine (versao de teste, separada do NULO)
+1. Node 22.12+. Nesta pasta: npm install ; pip install pyaudio websockets
+2. Nos dois terminais (PowerShell): $env:NULO_CALL_TOKEN="uma-senha-longa"
+3. Terminal 1: node bridge.js  (escaneie o QR: novo aparelho conectado; o neonize continua igual)
+4. Terminal 2: python call_manager.py   (use fone de ouvido)
+A pasta tokens/ guarda a sessao: nao compartilhe.
+
+ALTERACOES
+- Pasta nova nulo_call/ (bridge.js, call_manager.py, package.json, LEIA-ME.txt).
+  Nenhum arquivo existente do NULO foi modificado.
+- Correcao: audio atrasado reabria o microfone apos o fim da chamada.
+  Agora o audio so comeca depois de accept_call ou make_call.
+- Correcao: a ponte ignora audio remoto recebido apos o encerramento.
+- Correcao: removido o falso erro de microfone ao fechar a conexao.
+
+TESTADO (somente com WhatsApp e microfone simulados)
+Atender, encerrar, comando de ligar, senha errada, desconexao e descarte de audio atrasado.
+
+NAO TESTADO
+Chamada real, QR, audio nos dois sentidos, eco, latencia e Windows.
+
+AINDA FALTA
+Tela de chamada no NULO, integracao com nulo.py, nome/foto do contato,
+volume e cancelamento de eco, reconexao automatica, logs e testes automatizados.
